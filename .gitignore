@@ -1,0 +1,9 @@
+# extraido de archive.zip, se regenera al correr el notebook
+dataset/
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/

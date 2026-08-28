@@ -1,0 +1,13 @@
+columna,tipo,subtipo,comentario,dtype_pandas,n_unicos
+order_id,Categorica,Nominal (ID),"identificador del pedido, no se analiza como numero",int64,5000
+order_date,Categorica,Temporal (fecha),fecha del pedido,datetime64[us],5000
+customer_id,Categorica,Nominal (ID),identificador del cliente,int64,989
+product_category,Categorica,Nominal,rubro del producto,str,4
+region,Categorica,Nominal,region de la venta,str,4
+quantity,Numerica,Discreta,unidades compradas (enteros),int64,7
+unit_price,Numerica,Continua,precio unitario,float64,4788
+discount,Numerica,Continua,descuento como proporcion (0 a 1),float64,36
+payment_method,Categorica,Nominal,medio de pago,str,3
+delivery_days,Numerica,Discreta,dias de entrega (enteros),int64,11
+customer_rating,Numerica,Continua (ordinal),puntaje 1 a 5 con decimales,float64,41
+revenue,Numerica,Continua,ingreso de la venta (parece derivado),float64,4940
